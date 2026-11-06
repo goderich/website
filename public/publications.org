@@ -1,17 +1,19 @@
 #+macro: br @@html:<br>@@
 
 ** Journal Articles
-- 2026. (With Yi-Yang Cheng). The Matu'uwal Atayal case marking system revisited. /Taiwan Journal of Linguistics/ 24(1):2.
+- van Dam, Kellen Parker, David Snee, Johann-Mattis List, Andre Goderich, Luca Ciucci, Carlo Y. Meloni, Keen Thaam, Nora Muheim, Katja Bocklage, and Arne Rubehn. 2026. Besra: An Interactive Tool for Speech Annotation, Phonetic Analysis, and Computer-Assisted Fieldwork. /Open Research Europe/ 2026, 6:420.
+  {{{br}}}[[https://doi.org/10.12688/openreseurope.25173.1][DOI]] (Open Access)
+- Cheng, Yi-Yang and Andre Goderich. 2026. The Matu'uwal Atayal case marking system revisited. /Taiwan Journal of Linguistics/ 24(1):2.
   {{{br}}}[[https://toaj.stpi.niar.org.tw/index/journal/volume/4b1141f99b6aab4a019b7d72545c06cc][PDF]]
-- 2025. The impact of Japanese on the phonology of Plngawan and Klesan Atayal. /Tsing Hua Journal of Chinese Studies/ 55(4):653--681.
+- Goderich, Andre. 2025. The impact of Japanese on the phonology of Plngawan and Klesan Atayal. /Tsing Hua Journal of Chinese Studies/ 55(4):653--681.
   {{{br}}}[[https://thjcs.site.nthu.edu.tw/var/file/452/1452/img/5340/258888319.pdf][PDF]]
-- 2025. Formosan loanwords in four Atayal dialects. /Concentric: Studies in Linguistics/ 51(1):32--69.
+- Goderich, Andre. 2025. Formosan loanwords in four Atayal dialects. /Concentric: Studies in Linguistics/ 51(1):32--69.
   {{{br}}}[[file:static/Goderich_Formosan_loanwords.pdf][Manuscript]] • [[https://doi.org/10.1075/consl.23032.god][DOI]]
-- 2024. Dialectal distinctions in Plngawan Atayal: Current state and history. /Concentric: Studies in Linguistics/ 50(1):57--88.
+- Goderich, Andre. 2024. Dialectal distinctions in Plngawan Atayal: Current state and history. /Concentric: Studies in Linguistics/ 50(1):57--88.
   {{{br}}}[[file:static/Goderich_2024b_Dialectal_distinctions_in_Plngawan.pdf][Manuscript]] • [[https://doi.org/10.1075/consl.00034.god][DOI]]
-- 2024. Glottal stop alternations in Plngawan Atayal. /Journal of Taiwanese Languages and Literature/ 19(1):103--131.
+- Goderich, Andre. 2024. Glottal stop alternations in Plngawan Atayal. /Journal of Taiwanese Languages and Literature/ 19(1):103--131.
   {{{br}}}[[https://doi.org/10.6710/JTLL.202404_19(1).0003][DOI]] (Open Access)
-- 2021. Taokas-10 revisited: Taokas or Atayal? /Oceanic Linguistics/ 60(2):447--473.
+- Goderich, Andre. 2021. Taokas-10 revisited: Taokas or Atayal? /Oceanic Linguistics/ 60(2):447--473.
   {{{br}}}[[file:static/Goderich_2021_Taokas-10_revisited.pdf][Manuscript]] • [[https://doi.org/10.1353/ol.2021.0013][DOI]]
 
 ** Dissertation
